@@ -66,6 +66,9 @@ size = Vector2(274, 37)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fyqf7"]
 size = Vector2(140, 27.25)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jrdhs"]
+size = Vector2(173, 269)
+
 [node name="levelroot" type="Node2D" unique_id=1647784166]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1245059367]
@@ -509,3 +512,7 @@ shape = SubResource("RectangleShape2D_84rih")
 [node name="CollisionShape2D20" type="CollisionShape2D" parent="collision" unique_id=144433333]
 position = Vector2(1557, -391.625)
 shape = SubResource("RectangleShape2D_fyqf7")
+
+[node name="CollisionShape2D21" type="CollisionShape2D" parent="collision" unique_id=1162653514]
+position = Vector2(1331.5, 902.5)
+shape = SubResource("RectangleShape2D_jrdhs")
