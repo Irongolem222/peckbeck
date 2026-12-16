@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhpdkgjic38vw"
-path="res://.godot/imported/hammer head4.png-98179d5963f6dc408e9e924fb3897681.ctex"
+uid="uid://bdg83ri3pnp6u"
+path="res://.godot/imported/new-start .png-eb1c058326c34e34e5b0356a00602710.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://real art innit/hammer/hammer head4.png"
-dest_files=["res://.godot/imported/hammer head4.png-98179d5963f6dc408e9e924fb3897681.ctex"]
+source_file="res://real art innit/ui&texts/new-start .png"
+dest_files=["res://.godot/imported/new-start .png-eb1c058326c34e34e5b0356a00602710.ctex"]
 
 [params]
 

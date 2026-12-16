@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0mb7psxpodq0"
-path="res://.godot/imported/big ahh board2.png-4028c7b51192d7994bb24a405ba2d715.ctex"
+uid="uid://bxuudk8pmrfus"
+path="res://.godot/imported/wallyyy2.png-f4e3184825cd86c1c7157977323b8283.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://real art innit/wooden board/big ahh board2.png"
-dest_files=["res://.godot/imported/big ahh board2.png-4028c7b51192d7994bb24a405ba2d715.ctex"]
+source_file="res://assets/doodyy/wallyyy2.png"
+dest_files=["res://.godot/imported/wallyyy2.png-f4e3184825cd86c1c7157977323b8283.ctex"]
 
 [params]
 

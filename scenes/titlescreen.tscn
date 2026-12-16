@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://c03sb8hmyisbi"]
+
+[ext_resource type="Texture2D" uid="uid://dxlrd7xyskm6t" path="res://real art innit/ui&texts/pgbg.png" id="1_v7hj3"]
+[ext_resource type="Texture2D" uid="uid://cdb3k8pphx5lx" path="res://real art innit/W&Swallyy/wallyyy5.png" id="3_v6ms7"]
+[ext_resource type="Texture2D" uid="uid://c1ddub3lfb8p8" path="res://real art innit/ui&texts/title peckbeck3.png" id="5_v7hj3"]
+[ext_resource type="Texture2D" uid="uid://dv3t0mxs1dkca" path="res://real art innit/ui&texts/title peckbeck4.png" id="6_8or72"]
+[ext_resource type="Texture2D" uid="uid://dg2arh2gdagg" path="res://real art innit/blobb/blob falling/blob1.png" id="7_hcbn3"]
+[ext_resource type="Texture2D" uid="uid://cn8wbnuteyyrp" path="res://real art innit/blobb/blob falling/blob2.png" id="8_ybki2"]
+[ext_resource type="Texture2D" uid="uid://cav8sci7xo5k8" path="res://real art innit/blobb/blob falling/blob3.png" id="9_lsij0"]
+[ext_resource type="Script" uid="uid://bsn3atexac2a0" path="res://gdscrpts/animated_sprite_2d.gd" id="10_w77yj"]
+[ext_resource type="Texture2D" uid="uid://bpgrse7dnwwdl" path="res://real art innit/blobb/blob falling/blob4.png" id="10_y7yat"]
+[ext_resource type="Texture2D" uid="uid://pu85t2msw4gf" path="res://real art innit/blobb/blob falling/blob5.png" id="11_t3dwt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_anfsg"]
+atlas = ExtResource("7_hcbn3")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rh5o5"]
+atlas = ExtResource("8_ybki2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jykvo"]
+atlas = ExtResource("9_lsij0")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7132l"]
+atlas = ExtResource("10_y7yat")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqk3e"]
+atlas = ExtResource("11_t3dwt")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j4xi6"]
+atlas = ExtResource("11_t3dwt")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6lrwc"]
+atlas = ExtResource("10_y7yat")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2bwn"]
+atlas = ExtResource("11_t3dwt")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wvhbo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_anfsg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rh5o5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jykvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7132l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sqk3e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j4xi6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6lrwc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2bwn")
+}],
+"loop": 1,
+"name": &"fallll",
+"speed": 4.0
+}]
+
+[node name="Titlescreen" type="Control" unique_id=2132390236]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=721402711]
+layout_mode = 0
+offset_left = -8.0
+offset_top = -7.0
+offset_right = 1912.0
+offset_bottom = 1076.0
+texture = ExtResource("1_v7hj3")
+
+[node name="right wall" type="Node2D" parent="." unique_id=81087552]
+
+[node name="Sprite2D3" type="Sprite2D" parent="right wall" unique_id=1927752525]
+position = Vector2(1881, 957)
+scale = Vector2(0.91030914, 1.0715485)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D2" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=542408854]
+position = Vector2(67.971436, -90.05664)
+scale = Vector2(0.8394864, 0.7148985)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D5" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=412195725]
+position = Vector2(28.561768, -166.11475)
+scale = Vector2(1.0481068, 0.9660377)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D6" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=665053877]
+position = Vector2(20.935059, -453.286)
+scale = Vector2(0.6383852, 0.4344669)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D8" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=1375406797]
+position = Vector2(31.857178, -371.4251)
+scale = Vector2(1.0760642, 0.6796192)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D9" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=815708526]
+position = Vector2(70.83325, -737.26965)
+scale = Vector2(1.4589305, 0.9528208)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D14" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=380406791]
+position = Vector2(56.02466, -852.03796)
+scale = Vector2(0.8655242, 0.6091191)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D15" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=1930598622]
+position = Vector2(-2019.0944, -149.31671)
+scale = Vector2(1.0307297, 0.81695944)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=1706987066]
+position = Vector2(9.886719, 83.05731)
+scale = Vector2(0.800955, 0.74003166)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D4" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=1359679964]
+position = Vector2(70.92822, -518.3795)
+scale = Vector2(0.808245, 0.71471983)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D3" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=707356704]
+position = Vector2(37.349854, -280.90192)
+scale = Vector2(0.8990245, 0.845411)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D11" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=1768304619]
+position = Vector2(88.463135, -621.954)
+scale = Vector2(1.0472327, 0.74465317)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D10" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=442854752]
+position = Vector2(-2022.3899, 76.52472)
+scale = Vector2(1.0101401, 0.93483186)
+texture = ExtResource("3_v6ms7")
+
+[node name="Sprite2D16" type="Sprite2D" parent="right wall/Sprite2D3" unique_id=160138896]
+position = Vector2(-2053.149, -33.596313)
+scale = Vector2(1.020383, 0.8739106)
+texture = ExtResource("3_v6ms7")
+
+[node name="title" type="Sprite2D" parent="." unique_id=389592668]
+texture_filter = 1
+position = Vector2(768, 262.00012)
+scale = Vector2(4.482422, 4.0234365)
+texture = ExtResource("5_v7hj3")
+
+[node name="start" type="Sprite2D" parent="." unique_id=1499716004]
+texture_filter = 1
+position = Vector2(788.0001, 460)
+scale = Vector2(2.6435547, 2.2617192)
+texture = ExtResource("6_8or72")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=115545430]
+texture_filter = 1
+position = Vector2(284, 372)
+scale = Vector2(2, 2.078125)
+sprite_frames = SubResource("SpriteFrames_wvhbo")
+animation = &"fallll"
+autoplay = "fallll"
+script = ExtResource("10_w77yj")

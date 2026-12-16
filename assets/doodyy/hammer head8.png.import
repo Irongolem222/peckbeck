@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pvpxmqsw6ppe"
-path="res://.godot/imported/big ahh board3.png-850ba2e937713e8fbee08a253f959589.ctex"
+uid="uid://dfy43edjx81y0"
+path="res://.godot/imported/hammer head8.png-907465f29de94c826a8ea93834452acd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://real art innit/wooden board/big ahh board3.png"
-dest_files=["res://.godot/imported/big ahh board3.png-850ba2e937713e8fbee08a253f959589.ctex"]
+source_file="res://assets/doodyy/hammer head8.png"
+dest_files=["res://.godot/imported/hammer head8.png-907465f29de94c826a8ea93834452acd.ctex"]
 
 [params]
 

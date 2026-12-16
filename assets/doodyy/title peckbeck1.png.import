@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7x0dshmeaelq"
-path="res://.godot/imported/nail&wire1.png-f0255f28da8ab86d13bfe099b39496ae.ctex"
+uid="uid://jtvafd1t4m2w"
+path="res://.godot/imported/title peckbeck1.png-b3f6258b8ba626dae214a3a651c69636.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://real art innit/nail&wire/nail&wire1.png"
-dest_files=["res://.godot/imported/nail&wire1.png-f0255f28da8ab86d13bfe099b39496ae.ctex"]
+source_file="res://assets/doodyy/title peckbeck1.png"
+dest_files=["res://.godot/imported/title peckbeck1.png-b3f6258b8ba626dae214a3a651c69636.ctex"]
 
 [params]
 
