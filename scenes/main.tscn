@@ -1,3 +1,7 @@
 [gd_scene format=3 uid="uid://bbm2gs4pvhfj6"]
 
+[ext_resource type="PackedScene" uid="uid://dos2kp0dxt5w6" path="res://scenes/levelroot.tscn" id="1_o5qli"]
+
 [node name="main" type="Node2D" unique_id=287825484]
+
+[node name="levelroot" parent="." unique_id=1647784166 instance=ExtResource("1_o5qli")]

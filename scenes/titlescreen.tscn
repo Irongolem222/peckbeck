@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://c03sb8hmyisbi"]
 
+[ext_resource type="Script" uid="uid://dhj2gfiixfssm" path="res://gdscrpts/titlescreen.gd" id="1_8or72"]
 [ext_resource type="Texture2D" uid="uid://dxlrd7xyskm6t" path="res://real art innit/ui&texts/pgbg.png" id="1_v7hj3"]
 [ext_resource type="Texture2D" uid="uid://cdb3k8pphx5lx" path="res://real art innit/W&Swallyy/wallyyy5.png" id="3_v6ms7"]
+[ext_resource type="Texture2D" uid="uid://bdg83ri3pnp6u" path="res://real art innit/ui&texts/new-start .png" id="4_w77yj"]
 [ext_resource type="Texture2D" uid="uid://c1ddub3lfb8p8" path="res://real art innit/ui&texts/title peckbeck3.png" id="5_v7hj3"]
-[ext_resource type="Texture2D" uid="uid://dv3t0mxs1dkca" path="res://real art innit/ui&texts/title peckbeck4.png" id="6_8or72"]
 [ext_resource type="Texture2D" uid="uid://dg2arh2gdagg" path="res://real art innit/blobb/blob falling/blob1.png" id="7_hcbn3"]
 [ext_resource type="Texture2D" uid="uid://cn8wbnuteyyrp" path="res://real art innit/blobb/blob falling/blob2.png" id="8_ybki2"]
 [ext_resource type="Texture2D" uid="uid://cav8sci7xo5k8" path="res://real art innit/blobb/blob falling/blob3.png" id="9_lsij0"]
@@ -82,6 +83,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_8or72")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=721402711]
 layout_mode = 0
@@ -171,9 +173,9 @@ texture = ExtResource("5_v7hj3")
 
 [node name="start" type="Sprite2D" parent="." unique_id=1499716004]
 texture_filter = 1
-position = Vector2(788.0001, 460)
-scale = Vector2(2.6435547, 2.2617192)
-texture = ExtResource("6_8or72")
+position = Vector2(2739.9998, 512)
+scale = Vector2(2.9921062, 2.5172238)
+texture = ExtResource("4_w77yj")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=115545430]
 texture_filter = 1
@@ -183,3 +185,12 @@ sprite_frames = SubResource("SpriteFrames_wvhbo")
 animation = &"fallll"
 autoplay = "fallll"
 script = ExtResource("10_w77yj")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1836998274]
+texture_filter = 1
+layout_mode = 0
+offset_left = 512.0
+offset_top = 372.0
+offset_right = 769.0
+offset_bottom = 522.0
+texture_normal = ExtResource("4_w77yj")
