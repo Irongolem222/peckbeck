@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://dsdxb1nen823j"]
+
+[ext_resource type="Texture2D" uid="uid://dx1xfym4f8lga" path="res://real art innit/blobb/blob walking/blobwalking1.png" id="1_8gt5w"]
+[ext_resource type="Texture2D" uid="uid://blcuer4fn4j8c" path="res://real art innit/blobb/blob walking/blobwalking2.png" id="2_u7pkv"]
+[ext_resource type="Texture2D" uid="uid://5i8gio2yunyv" path="res://real art innit/blobb/blob walking/blobwalking3.png" id="3_0pbl4"]
+[ext_resource type="Texture2D" uid="uid://d1iclk6pnq4yt" path="res://real art innit/blobb/blob walking/blobwalking4.png" id="4_fdfpp"]
+[ext_resource type="Texture2D" uid="uid://baybn8jblpwxs" path="res://real art innit/blobb/blob walking/blobwalking5.png" id="5_oag30"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hlx7y"]
+atlas = ExtResource("1_8gt5w")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5k3l5"]
+atlas = ExtResource("2_u7pkv")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ra8ir"]
+atlas = ExtResource("3_0pbl4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q6m5e"]
+atlas = ExtResource("4_fdfpp")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1tdh"]
+atlas = ExtResource("5_oag30")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ifow5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hlx7y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5k3l5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ra8ir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q6m5e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c1tdh")
+}],
+"loop": 1,
+"name": &"blob walking",
+"speed": 9.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_abi3o"]
+size = Vector2(20, 17)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=306981495]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2012995593]
+sprite_frames = SubResource("SpriteFrames_ifow5")
+animation = &"blob walking"
+autoplay = "blob walking"
+frame = 3
+frame_progress = 0.9635212
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1164063783]
+position = Vector2(-8, 17.5)
+shape = SubResource("RectangleShape2D_abi3o")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1567156713]
+zoom = Vector2(3, 3)

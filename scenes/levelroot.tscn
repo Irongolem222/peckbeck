@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://c3mnlv0efdtl0" path="res://real art innit/W&Swallyy/wallyyy7.png" id="3_p8mrf"]
 [ext_resource type="Texture2D" uid="uid://00tqowr4ip44" path="res://real art innit/W&Swallyy/wallyyy8.png" id="4_eh37c"]
 [ext_resource type="Texture2D" uid="uid://c8byklvxfo13u" path="res://real art innit/W&Swallyy/wallyyy9.png" id="5_ygsqw"]
+[ext_resource type="PackedScene" uid="uid://ca7063dj2ixrx" path="res://scenes/doody.tscn" id="9_k77ho"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_akk43"]
 size = Vector2(807, 216)
@@ -19,7 +20,7 @@ size = Vector2(601, 148.5)
 size = Vector2(324, 49)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_abi3o"]
-size = Vector2(700, 562)
+size = Vector2(700, 148)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ibjym"]
 size = Vector2(748, 416.5)
@@ -28,7 +29,7 @@ size = Vector2(748, 416.5)
 size = Vector2(438, 131)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xeyld"]
-size = Vector2(160.5, 140)
+size = Vector2(160.5, 227)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2o4a8"]
 size = Vector2(144, 280)
@@ -46,7 +47,7 @@ size = Vector2(239, 36)
 size = Vector2(220.5, 35)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vs46a"]
-size = Vector2(206, 664)
+size = Vector2(445, 264)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_biwvw"]
 size = Vector2(183, 32)
@@ -69,16 +70,37 @@ size = Vector2(140, 27.25)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jrdhs"]
 size = Vector2(173, 269)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_og0m0"]
+size = Vector2(240.5, 285.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xkh67"]
+size = Vector2(140, 251.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cvve2"]
+size = Vector2(180, 109)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s35jc"]
+size = Vector2(341.5, 163.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o7hbt"]
+size = Vector2(239, 277)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k34qo"]
+size = Vector2(440.5, 131)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j5ykq"]
+size = Vector2(241, 420)
+
 [node name="levelroot" type="Node2D" unique_id=1647784166]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1245059367]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -627.0
-offset_top = -1583.0
-offset_right = 2708.0
-offset_bottom = 1803.0
+offset_left = -641.0
+offset_top = -1603.0
+offset_right = 2694.0
+offset_bottom = 1783.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_p8mrf")
@@ -155,101 +177,6 @@ texture_filter = 1
 position = Vector2(-122.2514, -234.37001)
 scale = Vector2(1.7127342, 1.1548561)
 texture = ExtResource("2_eh37c")
-
-[node name="Wallyyy5" type="Sprite2D" parent="Visuals" unique_id=1251384316]
-position = Vector2(1376, 1461)
-texture = ExtResource("1_n0r6k")
-
-[node name="Wallyyy9" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1384064247]
-position = Vector2(-1156, -417)
-texture = ExtResource("5_ygsqw")
-
-[node name="Wallyyy6" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1201889493]
-position = Vector2(-1302, -417)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy7" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=188350907]
-position = Vector2(-493, -328)
-texture = ExtResource("3_p8mrf")
-
-[node name="Wallyyy13" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=359342187]
-position = Vector2(-1028, -417)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy17" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=436769742]
-position = Vector2(86, -600)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy8" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1600140173]
-texture_filter = 1
-position = Vector2(-780, -417)
-texture = ExtResource("4_eh37c")
-
-[node name="Wallyyy14" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1725065831]
-position = Vector2(-908, -425)
-scale = Vector2(0.91796875, 0.91015625)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy15" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1847672406]
-texture_filter = 1
-position = Vector2(-639, -417)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy18" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1599883553]
-position = Vector2(-200, -328)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy16" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1304364159]
-position = Vector2(-346, -328)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy19" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1586533113]
-position = Vector2(-47, -469)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy21" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=369226194]
-position = Vector2(-52, -600)
-texture = ExtResource("4_eh37c")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=138795912]
-position = Vector2(-420, -1489)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22" unique_id=1836460856]
-position = Vector2(760, 63)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22/Wallyyy22" unique_id=279523776]
-position = Vector2(286, 0)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy23" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22" unique_id=210251540]
-position = Vector2(-7, -143)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22/Wallyyy23" unique_id=277417594]
-position = Vector2(760, 63)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22/Wallyyy23/Wallyyy22" unique_id=1759271442]
-position = Vector2(-476, -755)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy23" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22/Wallyyy23" unique_id=644343640]
-position = Vector2(0, -139)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22/Wallyyy23/Wallyyy23" unique_id=877007753]
-position = Vector2(760, 63)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5/Wallyyy22/Wallyyy23/Wallyyy23/Wallyyy22" unique_id=1406929191]
-position = Vector2(-475, -475)
-texture = ExtResource("2_k77ho")
-
-[node name="Wallyyy27" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1806212504]
-position = Vector2(199, -1023)
-texture = ExtResource("5_ygsqw")
 
 [node name="Wallyyy22" type="Sprite2D" parent="Visuals" unique_id=949581720]
 position = Vector2(943, -444)
@@ -348,25 +275,29 @@ position = Vector2(-190.00006, 554)
 scale = Vector2(0.74252737, 0.91571563)
 texture = ExtResource("4_eh37c")
 
+[node name="Wallyyy53" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1679540581]
+position = Vector2(1168.9551, -308.64886)
+scale = Vector2(1.0706612, 1.0574306)
+texture = ExtResource("5_ygsqw")
+
+[node name="Wallyyy52" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1110404946]
+position = Vector2(1014, -303)
+scale = Vector2(1.1019028, 1.0119916)
+texture = ExtResource("5_ygsqw")
+
 [node name="Wallyyy44" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=303328235]
 position = Vector2(-92, 540)
 scale = Vector2(0.8664283, 0.8555984)
-texture = ExtResource("5_ygsqw")
-
-[node name="Wallyyy44" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy44" unique_id=1679540581]
-position = Vector2(1455.3485, -991.87756)
-scale = Vector2(1.2357181, 1.235896)
-texture = ExtResource("5_ygsqw")
-
-[node name="Wallyyy44" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy44/Wallyyy44" unique_id=1110404946]
-position = Vector2(-144.72841, 5.342077)
-scale = Vector2(1.0291798, 0.95702887)
 texture = ExtResource("5_ygsqw")
 
 [node name="Wallyyy45" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=2129127980]
 position = Vector2(-647.0001, 547)
 scale = Vector2(0.91363746, 0.8352979)
 texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy54" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=2011387100]
+position = Vector2(780, 883)
+texture = ExtResource("5_ygsqw")
 
 [node name="Wallyyy46" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=25222059]
 position = Vector2(-295.00006, 542.99994)
@@ -378,57 +309,245 @@ position = Vector2(27, 542)
 scale = Vector2(0.83203125, 0.91015625)
 texture = ExtResource("5_ygsqw")
 
+[node name="Wallyyy55" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=394157946]
+position = Vector2(533.0001, 1174)
+scale = Vector2(0.81640625, 1)
+texture = ExtResource("4_eh37c")
+
 [node name="Wallyyy48" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1225526690]
 position = Vector2(-744.3057, 600.5166)
 scale = Vector2(0.9477007, 1.035286)
 texture = ExtResource("5_ygsqw")
+
+[node name="Wallyyy60" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=2082048077]
+position = Vector2(1027.8827, 1305.1138)
+scale = Vector2(0.93060416, 1.038173)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy61" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1415961051]
+position = Vector2(912, 1306)
+scale = Vector2(0.90230525, 0.9896135)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy66" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1334396088]
+position = Vector2(1193, 1169.0001)
+scale = Vector2(1.0209382, 1.1986215)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy65" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1521744358]
+position = Vector2(1188, 1027.0001)
+scale = Vector2(0.9898923, 1.1425571)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy64" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1369264135]
+position = Vector2(1275.9998, 1297.0001)
+scale = Vector2(1.0529578, 1.2574369)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy63" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=923988694]
+position = Vector2(651, 1316.0001)
+scale = Vector2(1.0209382, 1.1986215)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy62" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1051785502]
+position = Vector2(1147.3997, 1304.1843)
+scale = Vector2(0.9597905, 1.0891151)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy56" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1792648290]
+position = Vector2(779, 710)
+scale = Vector2(1, 1.0368352)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy59" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1318103055]
+position = Vector2(784, 1302)
+scale = Vector2(0.99978065, 1.0046692)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy58" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1333513191]
+position = Vector2(651, 1175)
+scale = Vector2(0.80982155, 1.0390625)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy57" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1139724925]
+position = Vector2(780, 601.875)
+scale = Vector2(1, 1.2197266)
+texture = ExtResource("4_eh37c")
 
 [node name="Wallyyy49" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=379195482]
 position = Vector2(29, 678)
 scale = Vector2(0.8200942, 0.95779365)
 texture = ExtResource("4_eh37c")
 
+[node name="Wallyyy69" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=2051721583]
+position = Vector2(1065, 600)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy72" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=877007753]
+position = Vector2(766, 197)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy71" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1882620442]
+position = Vector2(1069, 741)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy70" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=75791709]
+position = Vector2(536.98596, 901)
+scale = Vector2(0.84364045, 1.203125)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy68" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1723208288]
+position = Vector2(926, 883)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy67" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=2047621571]
+position = Vector2(1076, 883)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy50" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=10837994]
+position = Vector2(-139, 415)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy51" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1406929191]
+position = Vector2(291, -278)
+texture = ExtResource("2_k77ho")
+
 [node name="Wallyyy20" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=1981035726]
 position = Vector2(379, 1577)
 texture = ExtResource("2_k77ho")
 
-[node name="Wallyyy28" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=2011387100]
-position = Vector2(401, -694)
+[node name="Wallyyy73" type="Sprite2D" parent="Visuals/Wallyyy22" unique_id=644343640]
+position = Vector2(-16.5, 240)
+scale = Vector2(0.76953125, 0.7109375)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy51" type="Sprite2D" parent="Visuals" unique_id=120702163]
+position = Vector2(928, -313)
+scale = Vector2(0.9560281, 0.93470764)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy9" type="Sprite2D" parent="Visuals" unique_id=1384064247]
+position = Vector2(220, 1044)
 texture = ExtResource("5_ygsqw")
 
-[node name="Wallyyy24" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=394157946]
-position = Vector2(154.00012, -403)
-scale = Vector2(0.81640625, 1)
-texture = ExtResource("4_eh37c")
+[node name="Wallyyy5" type="Sprite2D" parent="Visuals" unique_id=1251384316]
+position = Vector2(1376, 1461)
+texture = ExtResource("1_n0r6k")
 
-[node name="Wallyyy23" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=1139724925]
-position = Vector2(403, -956)
-texture = ExtResource("4_eh37c")
-
-[node name="Wallyyy25" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=1333513191]
-position = Vector2(155.00012, -535)
-scale = Vector2(0.80982155, 1.0390625)
-texture = ExtResource("4_eh37c")
-
-[node name="Wallyyy29" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=1723208288]
-position = Vector2(547, -694)
+[node name="Wallyyy6" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1201889493]
+position = Vector2(-1302, -417)
 texture = ExtResource("2_k77ho")
 
-[node name="Wallyyy31" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=2047621571]
-position = Vector2(697, -694)
+[node name="Wallyyy7" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=188350907]
+position = Vector2(-493, -328)
+texture = ExtResource("3_p8mrf")
+
+[node name="Wallyyy13" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=359342187]
+position = Vector2(-1028, -417)
 texture = ExtResource("2_k77ho")
 
-[node name="Wallyyy26" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=2051721583]
-position = Vector2(686, -977)
+[node name="Wallyyy17" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=436769742]
+position = Vector2(86, -600)
 texture = ExtResource("2_k77ho")
 
-[node name="Wallyyy32" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=75791709]
-position = Vector2(157.98596, -676)
-scale = Vector2(0.84364045, 1.203125)
+[node name="Wallyyy8" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1600140173]
+texture_filter = 1
+position = Vector2(-780, -417)
 texture = ExtResource("4_eh37c")
 
-[node name="Wallyyy30" type="Sprite2D" parent="Visuals/Wallyyy22/Wallyyy20" unique_id=1882620442]
-position = Vector2(690, -836)
+[node name="Wallyyy14" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1725065831]
+position = Vector2(-908, -425)
+scale = Vector2(0.91796875, 0.91015625)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy15" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1847672406]
+texture_filter = 1
+position = Vector2(-639, -417)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy18" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1599883553]
+position = Vector2(-200, -328)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy16" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1304364159]
+position = Vector2(-346, -328)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy19" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1586533113]
+position = Vector2(-47, -469)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy21" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=369226194]
+position = Vector2(-52, -600)
+texture = ExtResource("4_eh37c")
+
+[node name="Wallyyy22" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=138795912]
+position = Vector2(-420, -1489)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy34" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=279523776]
+position = Vector2(626, -1426)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy33" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=210251540]
+position = Vector2(-565, -1664)
+scale = Vector2(0.79296875, 0.7265625)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy24" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=277417594]
+position = Vector2(333, -1569)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy23" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1759271442]
+position = Vector2(-143, -2324)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy31" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1046546235]
+position = Vector2(-575, -1768)
+scale = Vector2(0.81439966, 0.77957165)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy32" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=759841412]
+position = Vector2(-715, -1490)
+scale = Vector2(0.96073353, 0.99958915)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy30" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=364000770]
+position = Vector2(-701.23193, -1985.5005)
+scale = Vector2(0.6632468, 0.60773194)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy29" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1520261736]
+position = Vector2(-694, -1766)
+scale = Vector2(0.78242105, 0.77925134)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy28" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=287175429]
+position = Vector2(-858, -1489)
+scale = Vector2(0.92300886, 0.9991784)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy26" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1510476099]
+position = Vector2(-858, -1747.283)
+scale = Vector2(0.8028498, 0.8077866)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy25" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1239261761]
+position = Vector2(-858, -1625)
+scale = Vector2(0.8608353, 0.8984002)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy36" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=293633287]
+position = Vector2(-774, -1766)
+scale = Vector2(0.74877006, 0.72631234)
+texture = ExtResource("2_k77ho")
+
+[node name="Wallyyy27" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1806212504]
+position = Vector2(199, -1023)
+texture = ExtResource("5_ygsqw")
+
+[node name="Wallyyy35" type="Sprite2D" parent="Visuals/Wallyyy5" unique_id=1836460856]
+position = Vector2(340, -1426)
 texture = ExtResource("2_k77ho")
 
 [node name="collision" type="StaticBody2D" parent="." unique_id=2131517569]
@@ -446,7 +565,7 @@ position = Vector2(1085, 818.5)
 shape = SubResource("RectangleShape2D_ifow5")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="collision" unique_id=1576730715]
-position = Vector2(1763, 626)
+position = Vector2(1763, 419)
 shape = SubResource("RectangleShape2D_abi3o")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="collision" unique_id=800455233]
@@ -458,7 +577,7 @@ position = Vector2(1853, 8.5)
 shape = SubResource("RectangleShape2D_igqou")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="collision" unique_id=827671874]
-position = Vector2(1716.75, 144)
+position = Vector2(1719, 185.5)
 shape = SubResource("RectangleShape2D_xeyld")
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="collision" unique_id=538797425]
@@ -486,7 +605,7 @@ position = Vector2(1588.75, 181.5)
 shape = SubResource("RectangleShape2D_6eer2")
 
 [node name="CollisionShape2D14" type="CollisionShape2D" parent="collision" unique_id=464133139]
-position = Vector2(924, -200)
+position = Vector2(804, 13)
 shape = SubResource("RectangleShape2D_vs46a")
 
 [node name="CollisionShape2D15" type="CollisionShape2D" parent="collision" unique_id=1200835247]
@@ -516,3 +635,39 @@ shape = SubResource("RectangleShape2D_fyqf7")
 [node name="CollisionShape2D21" type="CollisionShape2D" parent="collision" unique_id=1162653514]
 position = Vector2(1331.5, 902.5)
 shape = SubResource("RectangleShape2D_jrdhs")
+
+[node name="CollisionShape2D22" type="CollisionShape2D" parent="collision" unique_id=1525024346]
+position = Vector2(866.25, -310.25)
+shape = SubResource("RectangleShape2D_og0m0")
+
+[node name="CollisionShape2D23" type="CollisionShape2D" parent="collision" unique_id=216152873]
+position = Vector2(510, -245.25)
+shape = SubResource("RectangleShape2D_xkh67")
+
+[node name="CollisionShape2D24" type="CollisionShape2D" parent="collision" unique_id=194637838]
+position = Vector2(671, -322.5)
+shape = SubResource("RectangleShape2D_cvve2")
+
+[node name="CollisionShape2D25" type="CollisionShape2D" parent="collision" unique_id=1959958089]
+position = Vector2(2041.75, -774.25)
+shape = SubResource("RectangleShape2D_s35jc")
+
+[node name="CollisionShape2D26" type="CollisionShape2D" parent="collision" unique_id=644175083]
+position = Vector2(1528.5, 775.5)
+shape = SubResource("RectangleShape2D_o7hbt")
+
+[node name="CollisionShape2D27" type="CollisionShape2D" parent="collision" unique_id=506060087]
+position = Vector2(1864.75, 833)
+shape = SubResource("RectangleShape2D_k34qo")
+
+[node name="CollisionShape2D28" type="CollisionShape2D" parent="collision" unique_id=2068444447]
+position = Vector2(2169, 689)
+shape = SubResource("RectangleShape2D_j5ykq")
+
+[node name="Pgbg" type="Sprite2D" parent="." unique_id=334263734]
+position = Vector2(1359, 1483.75)
+scale = Vector2(4.0625, 4.914062)
+texture = ExtResource("1_p8mrf")
+
+[node name="doody" parent="." unique_id=1530227232 instance=ExtResource("9_k77ho")]
+position = Vector2(109, 901)
