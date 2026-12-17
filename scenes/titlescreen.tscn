@@ -172,12 +172,6 @@ position = Vector2(768, 262.00012)
 scale = Vector2(4.482422, 4.0234365)
 texture = ExtResource("5_v7hj3")
 
-[node name="start" type="Sprite2D" parent="." unique_id=1499716004]
-texture_filter = 1
-position = Vector2(2739.9998, 512)
-scale = Vector2(2.9921062, 2.5172238)
-texture = ExtResource("4_w77yj")
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=115545430]
 texture_filter = 1
 position = Vector2(284, 372)
