@@ -161,7 +161,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"run",
-"speed": 5.0
+"speed": 12.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
@@ -173,8 +173,10 @@ script = ExtResource("1_ehv7x")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=675694936]
 sprite_frames = SubResource("SpriteFrames_wvhbo")
-animation = &"idle"
+animation = &"jump"
 autoplay = "idle"
+frame = 6
+frame_progress = 0.42623213
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=727520393]
 position = Vector2(-1, -1)
