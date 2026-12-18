@@ -3,9 +3,14 @@
 [ext_resource type="Texture2D" uid="uid://cd18ghg58nxrn" path="res://real art innit/doody/doody idle/doody idle1.png" id="1_e04d8"]
 [ext_resource type="Script" uid="uid://ocvi8tvqww3m" path="res://scenes/doody.gd" id="1_ehv7x"]
 [ext_resource type="Texture2D" uid="uid://bgq5qak70yp6" path="res://real art innit/doody/doody idle/doody idle2.png" id="2_ehv7x"]
+[ext_resource type="Texture2D" uid="uid://dx1xfym4f8lga" path="res://real art innit/blobb/blob walking/blobwalking1.png" id="2_r82ys"]
 [ext_resource type="Texture2D" uid="uid://cqj6o6ci10ohc" path="res://real art innit/doody/doody idle/doody idle3.png" id="3_88qmg"]
+[ext_resource type="Texture2D" uid="uid://blcuer4fn4j8c" path="res://real art innit/blobb/blob walking/blobwalking2.png" id="3_fqb6w"]
+[ext_resource type="Texture2D" uid="uid://5i8gio2yunyv" path="res://real art innit/blobb/blob walking/blobwalking3.png" id="4_1nc66"]
 [ext_resource type="Texture2D" uid="uid://coob3uutwxgb4" path="res://real art innit/doody/doody jump/Doodyjump1.png" id="4_socss"]
 [ext_resource type="Texture2D" uid="uid://dytt1ckofbt3g" path="res://real art innit/doody/doody jump/Doodyjump2.png" id="5_235ot"]
+[ext_resource type="Texture2D" uid="uid://d1iclk6pnq4yt" path="res://real art innit/blobb/blob walking/blobwalking4.png" id="5_x65ju"]
+[ext_resource type="Texture2D" uid="uid://baybn8jblpwxs" path="res://real art innit/blobb/blob walking/blobwalking5.png" id="6_el0di"]
 [ext_resource type="Texture2D" uid="uid://dkgp7thpfe8il" path="res://real art innit/doody/doody jump/Doodyjump3.png" id="6_trc51"]
 [ext_resource type="Texture2D" uid="uid://dgj67eauivtiv" path="res://real art innit/doody/doody jump/Doodyjump4.png" id="7_r82ys"]
 [ext_resource type="Texture2D" uid="uid://dxkxjm0nyqqu0" path="res://real art innit/doody/doody jump/Doodyjump5.png" id="8_fqb6w"]
@@ -19,6 +24,26 @@
 [ext_resource type="Texture2D" uid="uid://cgn58uo5s6rja" path="res://real art innit/doody/doody run/doodyrun6.png" id="16_kjwy0"]
 [ext_resource type="Texture2D" uid="uid://dkm52gmw82aor" path="res://real art innit/doody/doody run/doodyrun7.png" id="17_nt54s"]
 [ext_resource type="Texture2D" uid="uid://btlxolbmip0ik" path="res://real art innit/doody/doody run/doodyrun8.png" id="18_7ddtb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_55g1l"]
+atlas = ExtResource("2_r82ys")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m8dpl"]
+atlas = ExtResource("3_fqb6w")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_586c6"]
+atlas = ExtResource("4_1nc66")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_74pgb"]
+atlas = ExtResource("5_x65ju")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjwy0"]
+atlas = ExtResource("6_el0di")
+region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gfp1h"]
 atlas = ExtResource("1_e04d8")
@@ -96,6 +121,26 @@ region = Rect2(0, 0, 64, 64)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_55g1l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m8dpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_586c6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_74pgb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kjwy0")
+}],
+"loop": 1,
+"name": &"blob",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_gfp1h")
 }, {
 "duration": 1.0,
@@ -167,20 +212,27 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(20, 46)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ifow5"]
+size = Vector2(33.333336, 12.666666)
+
 [node name="doody" type="CharacterBody2D" unique_id=1530227232]
 scale = Vector2(1.5, 1.5)
 script = ExtResource("1_ehv7x")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=675694936]
+position = Vector2(6.666667, -3.3333335)
 sprite_frames = SubResource("SpriteFrames_wvhbo")
-animation = &"jump"
+animation = &"blob"
 autoplay = "idle"
-frame = 6
-frame_progress = 0.42623213
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=727520393]
+[node name="doodyshape" type="CollisionShape2D" parent="." unique_id=727520393]
 position = Vector2(-1, -1)
 shape = SubResource("RectangleShape2D_wvhbo")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=242548913]
 zoom = Vector2(2, 2)
+
+[node name="blobshape" type="CollisionShape2D" parent="." unique_id=1323311313]
+position = Vector2(-1.3333335, 16)
+shape = SubResource("RectangleShape2D_ifow5")
+disabled = true

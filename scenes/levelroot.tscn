@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://00tqowr4ip44" path="res://real art innit/W&Swallyy/wallyyy8.png" id="4_eh37c"]
 [ext_resource type="Texture2D" uid="uid://c8byklvxfo13u" path="res://real art innit/W&Swallyy/wallyyy9.png" id="5_ygsqw"]
 [ext_resource type="PackedScene" uid="uid://ca7063dj2ixrx" path="res://scenes/doody.tscn" id="9_k77ho"]
+[ext_resource type="PackedScene" uid="uid://beygof7i4cc88" path="res://scenes/shroom.tscn" id="10_p8mrf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_akk43"]
 size = Vector2(807, 216)
@@ -671,3 +672,30 @@ texture = ExtResource("1_p8mrf")
 
 [node name="doody" parent="." unique_id=1530227232 instance=ExtResource("9_k77ho")]
 position = Vector2(109, 901)
+
+[node name="shroom" parent="." unique_id=124461605 instance=ExtResource("10_p8mrf")]
+position = Vector2(1030, -86)
+
+[node name="shroom2" parent="." unique_id=56982098 instance=ExtResource("10_p8mrf")]
+position = Vector2(1636, 294)
+
+[node name="shroom3" parent="." unique_id=144377782 instance=ExtResource("10_p8mrf")]
+position = Vector2(978, 512)
+
+[node name="shroom4" parent="." unique_id=1912505376 instance=ExtResource("10_p8mrf")]
+position = Vector2(1661, 766)
+
+[node name="shroom5" parent="." unique_id=2029214916 instance=ExtResource("10_p8mrf")]
+position = Vector2(1414, 645)
+
+[node name="shroom6" parent="." unique_id=1252078305 instance=ExtResource("10_p8mrf")]
+position = Vector2(1641, 93)
+
+[node name="shroom7" parent="." unique_id=1798473964 instance=ExtResource("10_p8mrf")]
+position = Vector2(1355, 115)
+
+[node name="shroom8" parent="." unique_id=953341374 instance=ExtResource("10_p8mrf")]
+position = Vector2(1490, -73)
+
+[node name="shroom4" parent="shroom8" unique_id=1832481978 instance=ExtResource("10_p8mrf")]
+position = Vector2(-584, 223)
