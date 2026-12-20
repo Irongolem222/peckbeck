@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cdb3k8pphx5lx" path="res://real art innit/W&Swallyy/wallyyy5.png" id="1_n0r6k"]
 [ext_resource type="Texture2D" uid="uid://dxlrd7xyskm6t" path="res://real art innit/ui&texts/pgbg.png" id="1_p8mrf"]
 [ext_resource type="Texture2D" uid="uid://dauh741kq3dsb" path="res://real art innit/platforms/tree log.png" id="2_eh37c"]
+[ext_resource type="PackedScene" uid="uid://cdesh08q8pbni" path="res://gdscrpts/doodytied.tscn" id="2_gr3f7"]
 [ext_resource type="Texture2D" uid="uid://2j8sys3wok7k" path="res://real art innit/W&Swallyy/wallyyy6.png" id="2_k77ho"]
 [ext_resource type="Texture2D" uid="uid://cxc3ju6kxpg6h" path="res://real art innit/W&Swallyy/wallyyy13.png" id="2_n0r6k"]
 [ext_resource type="PackedScene" uid="uid://bf6u5bedejhui" path="res://scenes/hammer.tscn" id="2_ygsqw"]
@@ -93,6 +94,9 @@ size = Vector2(440.5, 131)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j5ykq"]
 size = Vector2(241, 420)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t7wid"]
+size = Vector2(727, 207.5)
+
 [node name="levelroot" type="Node2D" unique_id=1647784166]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1245059367]
@@ -106,6 +110,15 @@ offset_bottom = 1825.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_p8mrf")
+
+[node name="shards" parent="." unique_id=946832025 instance=ExtResource("2_gr3f7")]
+position = Vector2(657, -239)
+
+[node name="shards3" parent="shards" unique_id=435284986 instance=ExtResource("2_gr3f7")]
+position = Vector2(-157, 438)
+
+[node name="shards2" parent="shards" unique_id=2089157041 instance=ExtResource("2_gr3f7")]
+position = Vector2(1209, 343)
 
 [node name="CharacterBody2D" parent="." unique_id=376931469 instance=ExtResource("2_ygsqw")]
 position = Vector2(1962, 681)
@@ -668,6 +681,38 @@ shape = SubResource("RectangleShape2D_k34qo")
 [node name="CollisionShape2D28" type="CollisionShape2D" parent="collision" unique_id=2068444447]
 position = Vector2(2169, 689)
 shape = SubResource("RectangleShape2D_j5ykq")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision" unique_id=1390245433]
+position = Vector2(1509, -881)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29" unique_id=1689183812]
+position = Vector2(-543, 251)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29" unique_id=200276555]
+position = Vector2(-725, 681)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=419379789]
+position = Vector2(-342, 191)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=550968098]
+position = Vector2(-463, 205)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=1166461950]
+position = Vector2(-19, 197)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=1273282454]
+position = Vector2(-19, 197)
+shape = SubResource("RectangleShape2D_t7wid")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=616864783]
+position = Vector2(-19, 197)
+shape = SubResource("RectangleShape2D_t7wid")
 
 [node name="Pgbg" type="Sprite2D" parent="." unique_id=334263734]
 position = Vector2(1359, 1483.75)

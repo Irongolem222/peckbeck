@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://beygof7i4cc88"]
 
+[ext_resource type="Script" uid="uid://dosaf2x82ny6f" path="res://scenes/shroom.gd" id="1_rhi18"]
 [ext_resource type="Texture2D" uid="uid://bg71447dn75sw" path="res://real art innit/shroomss/Shroomss3.png" id="1_tuhju"]
 [ext_resource type="Texture2D" uid="uid://d2fj4bq5gxwmq" path="res://real art innit/shroomss/Shroomss4.png" id="2_rhi18"]
 [ext_resource type="Texture2D" uid="uid://c8p2klk5iju1n" path="res://real art innit/shroomss/Shroomss5.png" id="3_r0km2"]
@@ -36,7 +37,8 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_wvhbo"]
 radius = 17.0
 
-[node name="shroom" type="CharacterBody2D" unique_id=1832481978]
+[node name="shroom" type="Area2D" unique_id=2145480264]
+script = ExtResource("1_rhi18")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=757706617]
 sprite_frames = SubResource("SpriteFrames_wvhbo")
@@ -47,3 +49,5 @@ frame_progress = 0.93064624
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1921864276]
 position = Vector2(-4, -10)
 shape = SubResource("CircleShape2D_wvhbo")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

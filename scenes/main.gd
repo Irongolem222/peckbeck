@@ -1,6 +1,6 @@
 extends Node2D
 @onready var score_label: Label = $"HUD/score panel/ScoreLabel"
-@onready var game_over: CanvasLayer = $GameOver
+
 
 
 
@@ -48,9 +48,7 @@ func increase_score() -> void:
 		await get_tree().create_timer(1.0).timeout
 		get_tree().change_scene_to_file("res://scenes/cut_scene.tscn")
 	
-func show_game_over() -> void:
-	game_over.show() 
-	
+
 
 	
 

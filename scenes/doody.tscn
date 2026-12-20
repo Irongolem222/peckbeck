@@ -236,3 +236,7 @@ zoom = Vector2(2, 2)
 position = Vector2(-1.3333335, 16)
 shape = SubResource("RectangleShape2D_ifow5")
 disabled = true
+
+[node name="Headcheck" type="RayCast2D" parent="." unique_id=335471303]
+position = Vector2(0, -23.333334)
+target_position = Vector2(-0.6666667, 32.666668)

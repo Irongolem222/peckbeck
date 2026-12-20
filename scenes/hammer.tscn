@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bf6u5bedejhui"]
 
+[ext_resource type="Script" uid="uid://bwyjhwxcexrg2" path="res://scenes/hammer.gd" id="1_01xny"]
 [ext_resource type="Texture2D" uid="uid://bx616coa760vr" path="res://real art innit/hammer/hammer head6.png" id="1_puv5m"]
 [ext_resource type="Texture2D" uid="uid://pwgpeerp8eo" path="res://real art innit/hammer/hammer head7.png" id="2_01xny"]
 
@@ -26,6 +27,7 @@ animations = [{
 }]
 
 [node name="hammer" type="Area2D" unique_id=428251547]
+script = ExtResource("1_01xny")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1262973499]
 sprite_frames = SubResource("SpriteFrames_ifow5")
@@ -35,3 +37,5 @@ frame_progress = 0.7239922
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=334705646]
 polygon = PackedVector2Array(-3, 20, -10, 48, -1, 82, -88, 83, -82, 52, -86, 19, -43, 4)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
