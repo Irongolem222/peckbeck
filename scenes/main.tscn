@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b3h82f0nwbrjm" path="res://scenes/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://dos2kp0dxt5w6" path="res://scenes/levelroot.tscn" id="1_o5qli"]
 [ext_resource type="FontFile" uid="uid://c0cbqxuw4t7s0" path="res://My-handwriting.ttf" id="3_sugp2"]
+[ext_resource type="AudioStream" uid="uid://0yl3jirocydw" path="res://backgroundmusicmaster-pixel-adventure-382649 (1).mp3" id="4_jyhfs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(3382.5, 738.5)
@@ -77,6 +78,11 @@ horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="CanvasLayer/ColorRect/VBoxContainer" unique_id=784378089]
 layout_mode = 2
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=589596196]
+stream = ExtResource("4_jyhfs")
+volume_db = -10.0
+autoplay = true
 
 [connection signal="body_shape_entered" from="KillZone" to="." method="_on_kill_zone_body_shape_entered"]
 [connection signal="pressed" from="CanvasLayer/ColorRect/VBoxContainer/Button" to="." method="_on_button_pressed"]

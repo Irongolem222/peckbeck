@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://p3wrfikl5odk"]
+
+[ext_resource type="Script" uid="uid://b68akibi52h6s" path="res://scenes/endscene.gd" id="1_ilt2w"]
+[ext_resource type="Texture2D" uid="uid://d4n6to3q6nrn" path="res://real art innit/Endscene/Endscene1.png" id="2_sctay"]
+[ext_resource type="Texture2D" uid="uid://dhxjcndkwehnb" path="res://real art innit/Endscene/Endscene2.png" id="3_f8sd8"]
+[ext_resource type="Texture2D" uid="uid://db2uoaw4p83cp" path="res://real art innit/Endscene/Endscene3.png" id="4_sg3ao"]
+[ext_resource type="Texture2D" uid="uid://cnqimfflidr43" path="res://real art innit/Endscene/Endscene4.png" id="5_f6oy8"]
+[ext_resource type="Texture2D" uid="uid://bqffjope28kcm" path="res://real art innit/Endscene/Endscene5.png" id="6_coqxo"]
+[ext_resource type="Texture2D" uid="uid://d0aow744q6oe0" path="res://real art innit/Endscene/Endscene6.png" id="7_c4aq1"]
+[ext_resource type="Texture2D" uid="uid://ueis6dn6xn5d" path="res://real art innit/Endscene/Endscene7.png" id="8_1urr4"]
+[ext_resource type="Texture2D" uid="uid://b0rcgg0auukv5" path="res://real art innit/Endscene/Endscene8.png" id="9_i8cpn"]
+[ext_resource type="Texture2D" uid="uid://dbwxvtgk361ao" path="res://real art innit/Endscene/Endscene9.png" id="10_jb0e4"]
+[ext_resource type="Texture2D" uid="uid://cnc6lo7iem0e2" path="res://real art innit/Endscene/Endscene10.png" id="11_xprae"]
+[ext_resource type="Texture2D" uid="uid://nrf3p8nuuums" path="res://real art innit/Endscene/Endscene11.png" id="12_fndun"]
+[ext_resource type="Texture2D" uid="uid://b1qb5c3wrdu63" path="res://real art innit/Endscene/Endscene12.png" id="13_k38fh"]
+[ext_resource type="Texture2D" uid="uid://b7l0w7cgh4fbw" path="res://real art innit/Endscene/Endscene13.png" id="14_arjyf"]
+[ext_resource type="Texture2D" uid="uid://cfj4uncjal1xj" path="res://real art innit/Endscene/Endscene14.png" id="15_ldn7n"]
+[ext_resource type="Texture2D" uid="uid://hrjox82bcxro" path="res://real art innit/Endscene/Endscene15.png" id="16_yxpsw"]
+[ext_resource type="FontFile" uid="uid://c0cbqxuw4t7s0" path="res://My-handwriting.ttf" id="17_f8sd8"]
+
+[node name="Endscene" type="Control" unique_id=1146656710]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ilt2w")
+frames = Array[Texture2D]([ExtResource("2_sctay"), ExtResource("3_f8sd8"), ExtResource("4_sg3ao"), ExtResource("5_f6oy8"), ExtResource("6_coqxo"), ExtResource("7_c4aq1"), ExtResource("8_1urr4"), ExtResource("9_i8cpn"), ExtResource("10_jb0e4"), ExtResource("11_xprae"), ExtResource("12_fndun"), ExtResource("13_k38fh"), ExtResource("14_arjyf"), ExtResource("15_ldn7n"), ExtResource("16_yxpsw")])
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=165853031]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="playagain" type="Button" parent="." unique_id=512248333]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -15.5
+offset_right = 48.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.72911817, 0.49639577, 0.07611308, 1)
+theme_override_fonts/font = ExtResource("17_f8sd8")
+theme_override_font_sizes/font_size = 31
+text = "PLAYAGAIN"

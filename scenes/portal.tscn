@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bu3p4te4sd1v1"]
+
+[ext_resource type="Script" uid="uid://brru4x84fky14" path="res://scenes/portal.gd" id="1_1ffj6"]
+[ext_resource type="FontFile" uid="uid://c0cbqxuw4t7s0" path="res://My-handwriting.ttf" id="1_v0xau"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(213, 143)
+
+[node name="portal" type="Area2D" unique_id=1112916629]
+script = ExtResource("1_1ffj6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2025372102]
+position = Vector2(96.5, 61.5)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="HintLabel" type="Label" parent="." unique_id=1365887464]
+offset_left = -246.0
+offset_top = 121.0
+offset_right = -71.0
+offset_bottom = 144.0
+theme_override_colors/font_color = Color(0.91420263, 0.72908044, 0.14577731, 1)
+theme_override_fonts/font = ExtResource("1_v0xau")
+text = "Free all the frnds bro ...
+u not sneaky."

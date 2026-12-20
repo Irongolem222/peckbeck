@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://c8byklvxfo13u" path="res://real art innit/W&Swallyy/wallyyy9.png" id="5_ygsqw"]
 [ext_resource type="PackedScene" uid="uid://ca7063dj2ixrx" path="res://scenes/doody.tscn" id="9_k77ho"]
 [ext_resource type="PackedScene" uid="uid://beygof7i4cc88" path="res://scenes/shroom.tscn" id="10_p8mrf"]
+[ext_resource type="PackedScene" uid="uid://bu3p4te4sd1v1" path="res://scenes/portal.tscn" id="13_gr3f7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_akk43"]
 size = Vector2(807, 216)
@@ -686,32 +687,32 @@ shape = SubResource("RectangleShape2D_j5ykq")
 position = Vector2(1509, -881)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29" unique_id=1689183812]
-position = Vector2(-543, 251)
+[node name="CollisionShape2D30" type="CollisionShape2D" parent="collision" unique_id=1689183812]
+position = Vector2(966, -630)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29" unique_id=200276555]
-position = Vector2(-725, 681)
+[node name="CollisionShape2D31" type="CollisionShape2D" parent="collision" unique_id=200276555]
+position = Vector2(241, 51)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=419379789]
-position = Vector2(-342, 191)
+[node name="CollisionShape2D32" type="CollisionShape2D" parent="collision" unique_id=419379789]
+position = Vector2(-101, 242)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=550968098]
-position = Vector2(-463, 205)
+[node name="CollisionShape2D33" type="CollisionShape2D" parent="collision" unique_id=550968098]
+position = Vector2(-564, 447)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=1166461950]
-position = Vector2(-19, 197)
+[node name="CollisionShape2D34" type="CollisionShape2D" parent="collision" unique_id=1166461950]
+position = Vector2(-583, 644)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=1273282454]
-position = Vector2(-19, 197)
+[node name="CollisionShape2D35" type="CollisionShape2D" parent="collision" unique_id=1273282454]
+position = Vector2(-602, 841)
 shape = SubResource("RectangleShape2D_t7wid")
 
-[node name="CollisionShape2D29" type="CollisionShape2D" parent="collision/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29/CollisionShape2D29" unique_id=616864783]
-position = Vector2(-19, 197)
+[node name="CollisionShape2D36" type="CollisionShape2D" parent="collision" unique_id=616864783]
+position = Vector2(-621, 1038)
 shape = SubResource("RectangleShape2D_t7wid")
 
 [node name="Pgbg" type="Sprite2D" parent="." unique_id=334263734]
@@ -748,3 +749,6 @@ position = Vector2(1490, -73)
 
 [node name="shroom4" parent="shroom8" unique_id=1832481978 instance=ExtResource("10_p8mrf")]
 position = Vector2(-584, 223)
+
+[node name="portal" parent="." unique_id=1112916629 instance=ExtResource("13_gr3f7")]
+position = Vector2(1967, -747)
