@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bf6u5bedejhui"]
+
+[ext_resource type="Texture2D" uid="uid://bx616coa760vr" path="res://real art innit/hammer/hammer head6.png" id="1_puv5m"]
+[ext_resource type="Texture2D" uid="uid://pwgpeerp8eo" path="res://real art innit/hammer/hammer head7.png" id="2_01xny"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_puv5m"]
+atlas = ExtResource("2_01xny")
+region = Rect2(0, 0, 190, 228)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_01xny"]
+atlas = ExtResource("1_puv5m")
+region = Rect2(0, 0, 190, 228)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ifow5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_puv5m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_01xny")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="hammer" type="Area2D" unique_id=428251547]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1262973499]
+sprite_frames = SubResource("SpriteFrames_ifow5")
+autoplay = "default"
+frame = 1
+frame_progress = 0.7239922
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=334705646]
+polygon = PackedVector2Array(-3, 20, -10, 48, -1, 82, -88, 83, -82, 52, -86, 19, -43, 4)

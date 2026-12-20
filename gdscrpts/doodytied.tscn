@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cdesh08q8pbni"]
+
+[ext_resource type="Script" uid="uid://bwfc5ws5yebqm" path="res://area_2d.gd" id="1_g3v1s"]
+[ext_resource type="Texture2D" uid="uid://cfrcfvu6uhjju" path="res://real art innit/doody/save this doodddy.png" id="2_tq6lw"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wvhbo"]
+radius = 9.0
+height = 40.0
+
+[node name="doodytied" type="Area2D" unique_id=946832025]
+script = ExtResource("1_g3v1s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1600461851]
+texture = ExtResource("2_tq6lw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1276706958]
+position = Vector2(-3, 19)
+shape = SubResource("CapsuleShape2D_wvhbo")

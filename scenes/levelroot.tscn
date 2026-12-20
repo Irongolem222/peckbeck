@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dauh741kq3dsb" path="res://real art innit/platforms/tree log.png" id="2_eh37c"]
 [ext_resource type="Texture2D" uid="uid://2j8sys3wok7k" path="res://real art innit/W&Swallyy/wallyyy6.png" id="2_k77ho"]
 [ext_resource type="Texture2D" uid="uid://cxc3ju6kxpg6h" path="res://real art innit/W&Swallyy/wallyyy13.png" id="2_n0r6k"]
+[ext_resource type="PackedScene" uid="uid://bf6u5bedejhui" path="res://scenes/hammer.tscn" id="2_ygsqw"]
 [ext_resource type="Texture2D" uid="uid://c3mnlv0efdtl0" path="res://real art innit/W&Swallyy/wallyyy7.png" id="3_p8mrf"]
 [ext_resource type="Texture2D" uid="uid://00tqowr4ip44" path="res://real art innit/W&Swallyy/wallyyy8.png" id="4_eh37c"]
 [ext_resource type="Texture2D" uid="uid://c8byklvxfo13u" path="res://real art innit/W&Swallyy/wallyyy9.png" id="5_ygsqw"]
@@ -98,13 +99,16 @@ size = Vector2(241, 420)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -641.0
-offset_top = -1603.0
-offset_right = 2694.0
-offset_bottom = 1783.0
+offset_left = -616.0
+offset_top = -1561.0
+offset_right = 2719.0
+offset_bottom = 1825.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_p8mrf")
+
+[node name="CharacterBody2D" parent="." unique_id=376931469 instance=ExtResource("2_ygsqw")]
+position = Vector2(1962, 681)
 
 [node name="Visuals" type="Node2D" parent="." unique_id=992031439]
 texture_filter = 1

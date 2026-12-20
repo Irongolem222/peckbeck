@@ -1,7 +1,29 @@
 [gd_scene format=3 uid="uid://bbm2gs4pvhfj6"]
 
+[ext_resource type="Script" uid="uid://b3h82f0nwbrjm" path="res://scenes/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://dos2kp0dxt5w6" path="res://scenes/levelroot.tscn" id="1_o5qli"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(3382.5, 738.5)
+
 [node name="main" type="Node2D" unique_id=287825484]
+script = ExtResource("1_0wfyh")
 
 [node name="levelroot" parent="." unique_id=1647784166 instance=ExtResource("1_o5qli")]
+
+[node name="KillZone" type="Area2D" parent="." unique_id=208717201]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=921090427]
+position = Vector2(1079.75, 1493.75)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1466654062]
+
+[node name="Panel" type="Panel" parent="HUD" unique_id=278996529]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Scorelabel" type="Label" parent="HUD/Panel" unique_id=664896095]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
