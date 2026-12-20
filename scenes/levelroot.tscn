@@ -111,13 +111,13 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_p8mrf")
 
-[node name="shards" parent="." unique_id=946832025 instance=ExtResource("2_gr3f7")]
+[node name="doodytied" parent="." unique_id=946832025 instance=ExtResource("2_gr3f7")]
 position = Vector2(657, -239)
 
-[node name="shards3" parent="shards" unique_id=435284986 instance=ExtResource("2_gr3f7")]
+[node name="doodytied" parent="doodytied" unique_id=435284986 instance=ExtResource("2_gr3f7")]
 position = Vector2(-157, 438)
 
-[node name="shards2" parent="shards" unique_id=2089157041 instance=ExtResource("2_gr3f7")]
+[node name="doodytied2" parent="doodytied" unique_id=2089157041 instance=ExtResource("2_gr3f7")]
 position = Vector2(1209, 343)
 
 [node name="CharacterBody2D" parent="." unique_id=376931469 instance=ExtResource("2_ygsqw")]

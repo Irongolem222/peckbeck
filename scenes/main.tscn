@@ -7,6 +7,17 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(3382.5, 738.5)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sugp2"]
+bg_color = Color(0.47836792, 0.18882382, 0.12168675, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
 [node name="main" type="Node2D" unique_id=287825484]
 script = ExtResource("1_0wfyh")
 
@@ -20,14 +31,21 @@ shape = SubResource("RectangleShape2D_wvhbo")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1466654062]
 
-[node name="Panel" type="Panel" parent="HUD" unique_id=278996529]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Scorepanel" type="Panel" parent="HUD" unique_id=278996529]
+offset_top = 27.0
+offset_right = 114.0
+offset_bottom = 61.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_sugp2")
 
-[node name="Scorelabel" type="Label" parent="HUD/Panel" unique_id=664896095]
+[node name="Scorelabel" type="Label" parent="HUD/Scorepanel" unique_id=664896095]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 3.0
+offset_top = 5.0
+offset_right = 107.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("3_sugp2")
+theme_override_font_sizes/font_size = 21
+text = "SCORE : 0"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=164541857]
 visible = false
