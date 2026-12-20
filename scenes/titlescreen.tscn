@@ -190,3 +190,5 @@ offset_right = 769.0
 offset_bottom = 522.0
 texture_normal = ExtResource("4_w77yj")
 texture_pressed = ExtResource("12_8or72")
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
